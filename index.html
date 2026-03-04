@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gujju Smiley | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background: linear-gradient(-45deg, #0f172a, #1e3a8a, #0f766e, #7c3aed);
+    background-size:400% 400%;
+    animation: gradientMove 12s ease infinite;
+    color:white;
+}
+
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:22px;
+    font-weight:600;
+    color:#38bdf8;
+}
+
+.logo img{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    object-fit:cover;
+    border:2px solid #38bdf8;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:25px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:80px;
+    padding:0 8%;
+}
+
+.hero img{
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #38bdf8;
+    box-shadow:0 0 40px rgba(56,189,248,0.6);
+}
+
+.hero-text h1{
+    font-size:48px;
+}
+
+.hero-text span{
+    color:#38bdf8;
+}
+
+.hero-text p{
+    margin-top:15px;
+    font-size:20px;
+    color:#cbd5e1;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:#0f172a;
+    border-radius:25px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+    transform:scale(1.05);
+}
+
+
+section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:50px;
+    color:#38bdf8;
+}
+
+
+.about-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.about-card{
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    padding:25px;
+    width:300px;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.about-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px #38bdf8;
+}
+
+
+.skills-container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.skill-card{
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    padding:30px;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px #7c3aed;
+}
+
+
+.projects-container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.project-card{
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    padding:25px;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px #38bdf8;
+}
+
+.project-card a{
+    color:#ffcc66;
+    text-decoration:none;
+}
+
+
+.contact-container{
+    max-width:500px;
+    margin:auto;
+}
+
+.contact-card{
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    padding:30px;
+    border-radius:20px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input, textarea{
+    padding:10px;
+    border-radius:10px;
+    border:none;
+    background: rgba(255,255,255,0.1);
+    color:white;
+}
+
+button{
+    padding:12px;
+    border-radius:25px;
+    border:none;
+    background:#38bdf8;
+    font-weight:600;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+
+footer{
+    margin-top:40px;
+    text-align:center;
+    font-size:14px;
+}
+
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Responsive */
+@media(max-width:900px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="mypic.jpeg" alt="Gujju Smiley">
+        Gujju Smiley
+    </div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <img src="mypic.jpeg" alt="Profile">
+    <div class="hero-text">
+        <h1>Hi, I'm <span>Gujju Smiley</span></h1>
+        <p>B.Tech Student | CSE</p>
+        <p>
+        Aspiring Software Developer passionate about programming, problem solving,
+        and building professional web applications.
+    </p>
+        <a href="#" class="btn">Download Resume</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-container">
+        
+            
+          Hello! I'm Gujju Smiley .I am currently pursuing my BTECH in Computer Science.
+            I have strong interest in programming and problem solving. I am learning Data Structures,
+            Core Java, and Web Technologies like HTML and CSS. I enjoy participating in hackathons
+            and improving my coding skills through practice. I am a quick learner, self-motivated,
+            and always ready to take new challenges.  
+            </p>
+        </div>
+        
+            <p><b>Education:</b><br>
+            10th-ZP High school,karumudivaripalem <br>
+            Intermediate - Sri Saraswathi Juniour College,Ongole<br>
+            B.Tech - St. Mary's Group of Institutions,Guntur</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-container">
+        <div class="skill-card">C, Java, Python</div>
+        <div class="skill-card">Data Structures</div>
+        <div class="skill-card">HTML, CSS, JavaScript</div>
+        <div class="skill-card">Problem Solving</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-container">
+        <div class="project-card">
+            <h3>Time Table</h3>
+            <a href="#">View Project</a>
+        </div>
+        <div class="project-card">
+            <h3>Secure Voting Portal</h3>
+            <p>Secure authentication-based voting system with protected data handling.</p>
+            <a href="#">View Project</a>
+        </div>
+        <div class="project-card">
+            <h3></h3>Beauty Store Frontend</h3>
+            <p>Modern responsive e-commerce frontend with attractive UI design.</p> </h3>
+            <a href="#">View Project</a>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact-container">
+        
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea rows="4" placeholder="Message"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+    <footer>
+        <p>LinkedIn: linkedin.com/in/Smiley Gujju</p>
+        <p>Mobile: 9032519208</p>
+        <p>© 2026 Smiley Gujju</p>
+    </footer>
+</section>
+
+</body>
+</html>
